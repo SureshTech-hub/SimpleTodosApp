@@ -1,0 +1,30 @@
+/* Write your CSS here */
+.list-items {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 10px;
+}
+
+.todo-title {
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.delete-button {
+  font-family: 'Roboto';
+  font-size: 17px;
+  font-weight: 500;
+  color: #ff0b37;
+  background-color: transparent;
+  border-radius: 11px;
+  border: 1px solid #ff0b37;
+  width: 90px;
+  height: 35px;
+  cursor: pointer;
+  outline: none;
+}
